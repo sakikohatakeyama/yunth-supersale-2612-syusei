@@ -474,3 +474,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .bonus--v2 .p10__lt .ex{font-style:normal;margin-left:-.28em;margin-right:-.3em}
 .bonus--v2 .pt{margin-left:-.05em}
 .bonus--v2 .p10__lt>span{white-space:nowrap}
+.bonus--v2 .pt b{letter-spacing:-.03em}.bonus--v2 .pt i{margin-left:.04em}
