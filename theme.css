@@ -302,3 +302,8 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .bonus--v2{border-top:0}.bonus--v2 .p10{padding-top:6px}
 .bonus--v2 .p10__lt{padding-bottom:0;line-height:1}
 .cm{font-size:.66em;margin:0 -.1em 0 -.03em}
+/* 特別セットの対象商品: 文字を小さく */
+#gift .gift__names{font-size:12px;line-height:1.55;letter-spacing:0}
+#gift .gift__names2{font-size:11px;margin-top:4px}
+#gift .gift__tgt .note,#gift>.panel>.note{font-size:11px;line-height:1.6}
+@media (max-width:600px){#gift .gift__names{font-size:11px}#gift .gift__names2,#gift .gift__tgt .note,#gift>.panel>.note{font-size:10px}}
