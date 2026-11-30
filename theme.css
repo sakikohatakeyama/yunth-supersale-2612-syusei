@@ -174,3 +174,14 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .daydots .is-on::after{background:var(--cream)}
 @media (max-width:600px){.gacha__dates{display:grid;grid-template-columns:auto auto;gap:0 26px;font-size:36px;letter-spacing:0}}
 
+
+/* ---- ガチャ開催日: 丸バッジを横1列に ---- */
+.gacha__dates{container-type:inline-size;display:flex;justify-content:center;align-items:center;gap:2.2cqw;margin-top:14px;font-size:inherit}
+.gacha__dates .gd{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;width:22cqw;max-width:136px;aspect-ratio:1;border:2px solid #fff;border-radius:50%;line-height:1;color:#fff;font-family:var(--num);font-weight:600}
+.gacha__dates .gd i{font-family:var(--sans);font-weight:700;font-size:max(9px,2.5cqw);letter-spacing:.04em;margin-bottom:.9cqw}
+.gacha__dates .gd b{font-weight:600;font-size:max(17px,6.3cqw);letter-spacing:-.01em}
+.gacha__dates .gd small{font-family:var(--sans);font-weight:700;font-size:max(10px,2.7cqw);margin:.9cqw 0 0}
+@media (max-width:600px){.gacha__dates{display:flex;grid-template-columns:none;gap:2cqw;font-size:inherit}}
+/* 左: 「Yunthガチャ」の文字は赤 */
+.offers .g:not(.is-live) p,.offers .g:not(.is-live) p small{color:var(--hot)}
+.gacha__dates{margin-bottom:14px}
