@@ -185,3 +185,7 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 /* 左: 「Yunthガチャ」の文字は赤 */
 .offers .g:not(.is-live) p,.offers .g:not(.is-live) p small{color:var(--hot)}
 .gacha__dates{margin-bottom:14px}
+/* 左: 500名様も赤 */
+.offers .g:not(.is-live) .v,.offers .g:not(.is-live) .v b,.offers .g:not(.is-live) .v i{color:var(--hot)}
+/* 開催日バッジは少し内側に */
+.gacha__dates{width:84%;margin-left:auto;margin-right:auto}
