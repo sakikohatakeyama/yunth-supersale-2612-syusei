@@ -197,3 +197,21 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 /* 丸の日付をもう少し大きく */
 .gacha__dates .gd b{font-size:max(19px,7cqw)}
 @media (max-width:600px){.gacha__dates .gd b{font-size:max(18px,6.6cqw)}}
+
+/* ---- AUN修正 ---- */
+/* クーポン: 縁取りで背景に溶けない */
+.ticket{box-shadow:inset 0 0 0 3px #ffe3a6;outline:2px dashed #ffffffcc;outline-offset:-13px}
+/* PDRN: ポイント10倍と特別セットを1枠にまとめる */
+.bonus{margin-top:22px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.bonus .p10{margin:0;padding:14px 10px 8px;border:0}
+.bonus .p10__m .pt{font-size:72px}
+.bonus .p10__m{font-size:30px}
+.bonus .perk{margin:0;padding:12px 4px 14px;border-top:1px solid var(--rule)}
+.bonus .perk .note{margin-top:8px}
+@media (max-width:600px){.bonus .p10__m .pt{font-size:60px}.bonus .p10__m{font-size:24px}}
+/* ガチャ: FV素材のガチャ機 */
+.gacha__box{width:150px;height:auto;margin:0 auto 4px}
+@media (max-width:600px){.gacha__box{width:116px}}
+.gacha__mon{margin:10px 0 -4px;text-align:center;color:#fff;font-weight:700;font-size:16px;letter-spacing:.2em}
+.gacha__dates .gd b{font-size:max(24px,9cqw)}
+@media (max-width:600px){.gacha__dates .gd b{font-size:max(22px,8.4cqw)}}
