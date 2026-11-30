@@ -189,3 +189,8 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .offers .g:not(.is-live) .v,.offers .g:not(.is-live) .v b,.offers .g:not(.is-live) .v i{color:var(--hot)}
 /* 開催日バッジは少し内側に */
 .gacha__dates{width:84%;margin-left:auto;margin-right:auto}
+/* 開催日バッジ: 間を詰め、「第○回」を大きく */
+.gacha__dates{gap:2%}
+.gacha__dates .gd i{font-size:max(11px,3.7cqw);margin-bottom:.6cqw}
+.gacha__dates .gd b{font-size:max(17px,6.1cqw)}
+@media (max-width:600px){.gacha__dates{width:92%;gap:2%}.gacha__dates .gd i{font-size:max(10px,3.6cqw)}}
