@@ -351,3 +351,17 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__pz{height:104px}
 @media (max-width:600px){.gm__cap{height:24px}.gm__pz{height:72px}}
 .day.gm{display:flex;flex-direction:column}.gm__tgt{flex:1}
+/* ===== ガチャ機: 支給フレーム画像を使用 ===== */
+.gm__mc{display:block;width:100%;aspect-ratio:720/960;background:url(images/gacha-frame.webp?v=1) center/100% 100% no-repeat;filter:drop-shadow(0 10px 14px #0000004d)}
+.gm__cap,.gm__ring,.gm__base{display:none}
+.gm__globe{position:absolute;left:13%;right:13%;top:17.5%;height:50%;width:auto;aspect-ratio:auto;margin:0;padding:0;border-radius:0;background:none;box-shadow:none}
+.gm__globe .day__d{font-size:40px}
+.gm__pz{height:96px}
+@media (max-width:600px){.gm__globe .day__d{font-size:30px}.gm__pz{height:62px}.gm__globe .day__prize{font-size:13px}}
+.gm__globe{top:16%;height:52%}
+.gm__globe .day__d{font-size:36px}
+.gm__globe .state{margin-top:2px}
+.gm__globe .day__lbl{margin-top:4px;font-size:16px}
+.gm__pz{height:78px;margin-top:4px}
+.gm__globe .day__prize{font-size:15.5px;line-height:1.3}
+@media (max-width:600px){.gm__globe .day__d{font-size:28px}.gm__globe .day__lbl{font-size:13px;margin-top:2px}.gm__pz{height:56px}.gm__globe .day__prize{font-size:12.5px}}
