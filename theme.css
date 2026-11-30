@@ -519,3 +519,6 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
   font-family:var(--sans);font-weight:700;font-size:10cqw;letter-spacing:.06em;line-height:1;color:#fff;text-shadow:0 3px 10px #0000004d}
 .gm--end .state{visibility:hidden}
 .gm__globe .day__prize .pr-q{font-size:1.3em;letter-spacing:.2em;color:#f6dfa6}
+/* ガチャ内の「開催中/本日開催」は出さない(商品名の位置がずれないように) */
+.gm__globe .state{display:none !important}
+.gm__globe:has(.state:not(:empty)) .gm__pz,.gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:34cqw}
