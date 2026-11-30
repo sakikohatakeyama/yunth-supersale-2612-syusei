@@ -459,3 +459,9 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 @media (max-width:600px){.boost__v{padding-left:16px;gap:8px}.boost__d img{height:236px}.boost__v .pl{font-size:42px}}
 .calc--row .calc__l>span{white-space:nowrap}
 @media (max-width:600px){.calc--5 strong b{font-size:48px}.calc--5 strong em{font-size:23px}.calc--5{gap:6px}}
+/* 見出しを少し大きく、※を文字に寄せる */
+.h2{font-size:44px}
+.h2 small{font-size:24px}
+.h2 sup{margin-left:-.05em;letter-spacing:0;font-size:.4em}
+@media (max-width:600px){.h2{font-size:34px}.h2 small{font-size:20px}#new .h2{font-size:30px}}
+.h2 sup{margin-left:-.25em}
