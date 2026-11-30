@@ -499,3 +499,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__pz--q::after{content:"？";position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);
   font-family:var(--sans);font-weight:700;font-size:22cqw;line-height:1;color:#f6dfa6;
   text-shadow:0 0 12px #ffd77a99,0 3px 6px #0000008c}
+.gm__globe .day__prize--q{font-size:6.5cqw;letter-spacing:.2em;color:#f6dfa6}
