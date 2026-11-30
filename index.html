@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=48">
+<link rel="stylesheet" href="style.css?v=49">
 <link rel="stylesheet" href="theme.css?v=12">
 </head>
 <body>
@@ -20,23 +20,26 @@
 <svg class="orn orn--l" viewBox="0 0 250 140" aria-hidden="true"><path d="M34 0v52" stroke="#c9a25a" stroke-width="1.5"/><rect x="28" y="50" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="34" cy="78" r="20" fill="url(#oY)"/><path d="M88 0v22" stroke="#c9a25a" stroke-width="1.5"/><rect x="82" y="20" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="88" cy="43" r="15" fill="url(#oP)"/><path d="M132 0v66" stroke="#c9a25a" stroke-width="1.5"/><rect x="126" y="64" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="132" cy="97" r="25" fill="url(#oP)"/><path d="M186 0v34" stroke="#c9a25a" stroke-width="1.5"/><rect x="180" y="32" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="186" cy="58" r="18" fill="url(#oW)"/><path d="M226 0v12" stroke="#c9a25a" stroke-width="1.5"/><rect x="220" y="10" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="226" cy="30" r="12" fill="url(#oY)"/></svg>
 <svg class="orn orn--r" viewBox="0 0 250 140" aria-hidden="true"><path d="M34 0v52" stroke="#c9a25a" stroke-width="1.5"/><rect x="28" y="50" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="34" cy="78" r="20" fill="url(#oY)"/><path d="M88 0v22" stroke="#c9a25a" stroke-width="1.5"/><rect x="82" y="20" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="88" cy="43" r="15" fill="url(#oP)"/><path d="M132 0v66" stroke="#c9a25a" stroke-width="1.5"/><rect x="126" y="64" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="132" cy="97" r="25" fill="url(#oP)"/><path d="M186 0v34" stroke="#c9a25a" stroke-width="1.5"/><rect x="180" y="32" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="186" cy="58" r="18" fill="url(#oW)"/><path d="M226 0v12" stroke="#c9a25a" stroke-width="1.5"/><rect x="220" y="10" width="12" height="9" rx="2" fill="url(#oG)"/><circle cx="226" cy="30" r="12" fill="url(#oY)"/></svg>
 
-<!-- 左: ページメニュー -->
-<aside class="rail rail--l" aria-label="ページメニュー">
-  <div class="rbox">
-    <div class="rbox__head">
-      <img class="rail__logo" src="images/logo.png" width="903" height="299" alt="Yunth">
-      <p class="rail__ttl">Rakutenスーパー<b>SALE</b></p>
-      <p class="rail__term">12/2<small>(水)</small>&thinsp;10:00<br>〜12/11<small>(金)</small>&thinsp;9:59</p>
-    </div>
-    <nav><ul class="menu" data-menu></ul></nav>
-  </div>
-</aside>
-
-<!-- 右: 施策メニュー -->
-<aside class="rail rail--r" aria-label="施策メニュー">
+<!-- 左: 施策メニュー(ガチャのカウントダウン＋クーポン一覧) -->
+<aside class="rail rail--l" aria-label="施策メニュー">
   <div class="rbox">
     <div class="rbox__head rcd" data-gcd><p class="gcd__l"></p><p class="gcd__n"></p></div>
     <nav class="offers" data-offers></nav>
+  </div>
+</aside>
+
+<!-- 右: はじめての方 -->
+<aside class="rail rail--r" aria-label="はじめての方">
+  <div class="rbox newbox">
+    <div class="rbox__head newbox__head"><svg class="wakaba" viewBox="0 0 40 54" aria-hidden="true"><path d="M20 11 3 2v34l17 15Z" fill="#ffd400" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 11 37 2v34L20 51Z" fill="#15a34a" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><p>Yunthを<br>はじめて購入される方へ</p></div>
+    <div class="newbox__body">
+      <p class="newbox__l">新規購入者限定<br>エントリーで</p>
+      <p class="newbox__m"><span class="jp">ポイント</span><b>+9</b><i>倍</i></p>
+      <p class="newbox__t">12/4<small>(金)</small>&thinsp;20:00<br>〜12/11<small>(金)</small>&thinsp;1:59</p>
+      <a class="btn btn--gold newbox__btn" data-link="entry" href="#new">エントリーする</a>
+      <a class="newbox__more" href="#new">詳しく見る</a>
+      <p class="newbox__note">※エントリー・購入条件あり。<br>獲得ポイントには上限があります。</p>
+    </div>
   </div>
 </aside>
 
@@ -275,7 +278,7 @@
   <a href="#boost">Deep<br>Boost</a>
 </nav>
 
-<script src="app.js?v=28"></script>
+<script src="app.js?v=29"></script>
 <script src="snow.js?v=1"></script>
 </body>
 </html>

@@ -617,3 +617,21 @@ sup{font-size:max(10px,.42em);font-weight:500;vertical-align:super;line-height:0
 /* 「当たるアイテム」も「対象商品」と同じ大きさに */
 .day .day__lbl{font-size:21px;letter-spacing:.12em}
 @media (max-width:600px){.day .day__lbl{font-size:18px}}
+
+/* ---- PC右: はじめての方(若葉マーク) ---- */
+.newbox{text-align:center}
+.newbox__head{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 10px 14px}
+.wakaba{width:40px;height:auto;filter:drop-shadow(0 2px 3px #0005)}
+.newbox__head p{font-weight:700;font-size:19px;line-height:1.4;color:#fff}
+.newbox__body{padding:16px 14px 18px;color:#fff}
+.newbox__l{font-weight:700;font-size:16px;line-height:1.5}
+.newbox__m{display:flex;align-items:baseline;justify-content:center;margin-top:6px;font-weight:700;font-size:26px;line-height:1;white-space:nowrap}
+.newbox__m b{font-family:var(--num);font-weight:600;font-size:86px;line-height:.9;letter-spacing:-.04em;margin-left:-.05em;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.newbox__m i{font-size:44px;margin-left:.02em;position:relative;top:-.06em;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.newbox__t{margin-top:12px;font-family:var(--num);font-weight:600;font-size:18px;line-height:1.4;color:var(--cream)}
+.newbox__t small{font-family:var(--sans);font-size:13px}
+.newbox__btn{margin-top:14px;padding:12px 8px;font-size:18px}
+.newbox__more{display:inline-block;margin-top:10px;font-weight:700;font-size:15px;color:#fff;text-underline-offset:3px;text-decoration-color:var(--gold)}
+.newbox__note{margin-top:10px;font-size:12px;line-height:1.6;color:var(--soft)}
+@media (min-width:1220px) and (max-height:859px){.newbox__m b{font-size:70px}.newbox__body{padding:12px 12px 14px}}
+.rail--l{text-align:center}

@@ -231,7 +231,8 @@
 
   /* ---- 左メニュー ---- */
   var secs = $$('section[data-title]').filter(function (s) { return !s.hidden; });
-  $('[data-menu]').innerHTML = secs.map(function (s) {
+  var menuEl = $('[data-menu]');
+  if (menuEl) menuEl.innerHTML = secs.map(function (s) {
     return '<li><a href="#' + s.id + '">' + s.dataset.title + '</a></li>';
   }).join('');
 
@@ -242,8 +243,7 @@
     { to: 'skin', t: 'スキンケア<br>クーポン', v: off(30) },
     { to: 'more', t: 'シートマスク<br>ほかクーポン', v: off(20) },
     { to: 'boost', t: 'Deep Boost<br>クーポン', v: '<b>7,809</b><i>円OFF</i>', cls: 'yen' },
-    { to: 'deal', t: '楽天スーパー<br>DEAL 最大', v: off(50, '還元') },
-    { to: 'new', t: 'はじめての方<br>ポイント', v: '<b>+9</b><i>倍</i>' }
+    { to: 'deal', t: '楽天スーパー<br>DEAL 最大', v: off(50, '還元') }
   ];
   $('[data-offers]').innerHTML = OFFERS.map(function (o) {
     return '<a href="#' + o.to + '" class="' + (o.cls || '') + '" data-offer="' + o.to + '"><p>' + o.t + '<small></small></p><span class="v">' + o.v + '</span></a>';
