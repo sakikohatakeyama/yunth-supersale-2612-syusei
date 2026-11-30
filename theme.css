@@ -505,3 +505,9 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gacha__dates--cap .gd::before,.gacha__dates--cap .gd::after{content:none}
 .gacha__dates--cap .gd i{color:#fff;text-shadow:0 1px 2px #b0103d80}
 .gacha__dates--cap .gd b,.gacha__dates--cap .gd small{color:var(--wine)}
+/* 12/3以外: ガチャ全体にスモーク(支給シルエット)＋白い「？」 */
+.gm__pz--q .pz{filter:drop-shadow(0 3px 5px #0006);opacity:1}
+.gm__pz--q::before,.gm__pz--q::after{content:none}
+.gm--q .gm__mc::after{content:"";position:absolute;inset:0;z-index:3;background:url(images/gacha-smoke.webp?v=1) center/100% 100% no-repeat;pointer-events:none}
+.gm--q .gm__mc::before{content:"？";position:absolute;left:50%;top:44%;z-index:4;transform:translate(-50%,-50%);
+  font-family:var(--sans);font-weight:700;font-size:30cqw;line-height:1;color:#fff;text-shadow:0 4px 12px #0000004d}
