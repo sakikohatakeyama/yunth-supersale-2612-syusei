@@ -215,3 +215,8 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gacha__mon{margin:10px 0 -4px;text-align:center;color:#fff;font-weight:700;font-size:16px;letter-spacing:.2em}
 .gacha__dates .gd b{font-size:max(24px,9cqw)}
 @media (max-width:600px){.gacha__dates .gd b{font-size:max(22px,8.4cqw)}}
+/* クーポン券: 金地＋赤文字、ボタンは赤 */
+.ticket{background:var(--gold-grad);color:var(--hot);box-shadow:inset 0 0 0 3px #fff6dc;outline:2px dashed #b5122acc;outline-offset:-13px}
+.ticket .cp,.ticket .cp b,.ticket .cp i,.ticket p{color:var(--hot)}
+.ticket .btn,.ticket .btn--gold{background:var(--hot);color:#fff}
+.ticket .btn:hover{filter:brightness(1.08)}
