@@ -307,3 +307,6 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 #gift .gift__names2{font-size:11px;margin-top:4px}
 #gift .gift__tgt .note,#gift>.panel>.note{font-size:11px;line-height:1.6}
 @media (max-width:600px){#gift .gift__names{font-size:11px}#gift .gift__names2,#gift .gift__tgt .note,#gift>.panel>.note{font-size:10px}}
+/* 特別セット※: ※は文字の右肩に付け、見出しは中央のまま */
+.bonus--v2 .perk__h{position:relative;display:table;margin-left:auto;margin-right:auto}
+.bonus--v2 .perk__h sup{position:absolute;left:100%;top:.12em;margin-left:.06em;font-size:.42em;line-height:1;vertical-align:baseline}
