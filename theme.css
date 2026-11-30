@@ -388,3 +388,27 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .cal{display:none;margin:0 24px 26px}
 .calsec.is-open .cal{display:block}
 @media (max-width:600px){.calsec__h button{padding:17px 18px;font-size:22px}.calsec__h i{width:26px;height:26px}.calsec__h i::before,.calsec__h i::after{left:7px;top:12px;width:12px}.cal{margin:0 12px 20px}}
+
+/* ガチャ: 「当たるアイテム」をガラスの丸に沿ったアーチに、アイテム画像を大きく */
+.gm__mc{position:relative}
+.gm__arc{position:absolute;inset:0;z-index:2;width:100%;height:100%;overflow:visible;pointer-events:none}
+.gm__arc text{font-family:var(--sans);font-weight:700;font-size:54px;letter-spacing:.12em;fill:#f3d592}
+.gm__globe{top:21.5%;height:47.5%;left:12%;right:12%;justify-content:center}
+.gm__globe .day__d{font-size:30px}
+.gm__pz{height:122px;margin-top:6px}
+.gm__globe .day__prize{margin-top:4px;font-size:15px;line-height:1.3}
+@media (max-width:600px){.gm__globe .day__d{font-size:24px}.gm__pz{height:80px;margin-top:3px}.gm__globe .day__prize{font-size:12px;margin-top:2px}.gm__globe .state{font-size:12px;padding:0 10px}}
+/* ガチャ: ガラス内はカード幅基準(cqw)で配置 → どの幅でも収まる */
+.gm__mc{container-type:inline-size}
+.gm__globe{top:23%;height:46%;left:12%;right:12%;justify-content:flex-start}
+.gm__globe .day__d{font-size:9cqw;line-height:1.05}
+.gm__globe .day__d small{font-size:.45em}
+.gm__globe .state{margin-top:1cqw;font-size:3.8cqw;padding:.3cqw 3cqw;line-height:1.4}
+.gm__pz{height:27cqw;margin-top:1.5cqw;gap:1.5cqw}
+.gm__globe .day__prize{margin-top:1.5cqw;font-size:4.5cqw;line-height:1.25}
+.gm__globe{top:22.5%;height:47%}
+.gm__globe .day__d{font-size:8.2cqw}
+.gm__globe .state{margin-top:.6cqw;font-size:3.5cqw}
+.gm__pz{height:32cqw;margin-top:1cqw}
+.gm__globe .day__prize{margin-top:1cqw;font-size:4.3cqw}
+.gm__globe{top:22%;height:46%}.gm__pz{height:30cqw}

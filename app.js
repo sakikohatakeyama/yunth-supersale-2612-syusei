@@ -34,7 +34,7 @@
   // img: 対象商品の切り抜き画像(images/ に置いてファイル名を入れる。横長 1200×600px 目安)
   var GACHA = [
     { m: '12/3', w: '木', day: '12-03', img: '', items: ['vc'], prize: '今治タオル ＆ 乳液ミニ', pz: ['towel', 'milk'] },
-    { m: '12/4', w: '金', day: '12-04', img: '', items: ['vc', 'va', 'az', 'pdrn', 'box', 'mask', 'boost'], prize: 'Yunthオリジナル トートバッグ', pz: ['tote'] },
+    { m: '12/4', w: '金', day: '12-04', img: '', items: ['vc', 'va', 'az', 'pdrn', 'box', 'mask', 'boost'], prize: 'Yunthオリジナル<br>トートバッグ', pz: ['tote'] },
     { m: '12/5', w: '土', day: '12-05', img: '', items: ['vc', 'va', 'az', 'pdrn', 'box', 'mask', 'boost'], prize: '美容液収納ボックス<br>＆ シュシュ(ピンク)', pz: ['box', 'scp'] },
     { m: '12/10', w: '木', day: '12-10', img: '', items: ['vc', 'va', 'az', 'pdrn', 'boost'], prize: 'スクエアシートマスク10枚<br>＆ シュシュ(ベージュ)', pz: ['sqmask', 'scb'] }
   ].map(function (g) {
@@ -102,9 +102,10 @@
     var size = g.items.length === 1 ? 'tgp--1' : (serums.length === 4 && others.length === 1) ? 'tgp--grid' : '';
     var pz = (g.pz || []).map(function (k) { return '<img class="pz pz--' + k + '" src="images/pz-' + k + '.webp" alt="" loading="lazy">'; }).join('');
     return '<article class="day gm"><div class="gm__mc">' +
+      '<svg class="gm__arc" viewBox="0 0 1000 1333" aria-hidden="true"><path id="gmArc' + i + '" d="M240,421 A300,300 0 0 1 760,421" fill="none"/><text><textPath href="#gmArc' + i + '" startOffset="50%" text-anchor="middle">当たるアイテム</textPath></text></svg>' +
       '<div class="gm__cap"></div><div class="gm__ring"></div>' +
       '<div class="gm__globe"><div class="day__top"><p class="day__d">' + g.m + '<small>(' + g.w + ')</small></p><p class="state" data-gstate="' + i + '"></p></div>' +
-      '<p class="day__lbl">当たるアイテム</p>' + (pz ? '<div class="gm__pz">' + pz + '</div>' : '') + '<p class="day__prize">' + g.prize + '</p></div>' +
+      (pz ? '<div class="gm__pz">' + pz + '</div>' : '') + '<p class="day__prize">' + g.prize + '</p></div>' +
       '<div class="gm__ring gm__ring--b"></div><div class="gm__base"><i class="gm__knob"></i></div></div>' +
       '<div class="gm__tgt"><p class="day__lbl day__lbl--tgt">対象商品</p>' +
       '<div class="tgp ' + size + '">' + pics + '</div></div></article>';
