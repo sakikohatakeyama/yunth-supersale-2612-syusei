@@ -194,3 +194,6 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gacha__dates .gd i{font-size:max(11px,3.7cqw);margin-bottom:.6cqw}
 .gacha__dates .gd b{font-size:max(17px,6.1cqw)}
 @media (max-width:600px){.gacha__dates{width:92%;gap:2%}.gacha__dates .gd i{font-size:max(10px,3.6cqw)}}
+/* 丸の日付をもう少し大きく */
+.gacha__dates .gd b{font-size:max(19px,7cqw)}
+@media (max-width:600px){.gacha__dates .gd b{font-size:max(18px,6.6cqw)}}
