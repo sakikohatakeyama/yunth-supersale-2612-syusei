@@ -412,3 +412,5 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__pz{height:32cqw;margin-top:1cqw}
 .gm__globe .day__prize{margin-top:1cqw;font-size:4.3cqw}
 .gm__globe{top:22%;height:46%}.gm__pz{height:30cqw}
+/* 特別セットの対象商品: 帯なしで「対象商品：」を先頭に */
+#gift .gift__k{font-weight:700;color:var(--gold-l);margin-right:.2em}
