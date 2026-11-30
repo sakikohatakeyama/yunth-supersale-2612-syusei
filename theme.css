@@ -457,3 +457,5 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .main{overflow:clip}
 /* スマホ: Deep Boost 美顔器を小さく、全体を少し右へ */
 @media (max-width:600px){.boost__v{padding-left:16px;gap:8px}.boost__d img{height:236px}.boost__v .pl{font-size:42px}}
+.calc--row .calc__l>span{white-space:nowrap}
+@media (max-width:600px){.calc--5 strong b{font-size:48px}.calc--5 strong em{font-size:23px}.calc--5{gap:6px}}
