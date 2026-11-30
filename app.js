@@ -101,11 +101,11 @@
     // 美容液4つ＋その他1つの日は、美容液を2×2、右にその他
     var size = g.items.length === 1 ? 'tgp--1' : (serums.length === 4 && others.length === 1) ? 'tgp--grid' : '';
     var pz = (g.pz || []).map(function (k) { return '<img class="pz pz--' + k + '" src="images/pz-' + k + '.webp" alt="" loading="lazy">'; }).join('');
-    return '<article class="day gm' + (g.day === '12-03' ? '' : ' gm--q') + '"><div class="gm__mc">' +
+    return '<article class="day gm" data-gi="' + i + '"><div class="gm__mc">' +
       '<svg class="gm__arc" viewBox="0 0 1000 1333" aria-hidden="true"><path id="gmArc' + i + '" d="M100,142 A680,680 0 0 1 900,142" fill="none"/><text><textPath href="#gmArc' + i + '" startOffset="50%" text-anchor="middle">当たるアイテム</textPath></text></svg>' +
       '<div class="gm__cap"></div><div class="gm__ring"></div>' +
       '<div class="gm__globe"><div class="day__top"><p class="day__d">' + g.m + '<small>(' + g.w + ')</small></p><p class="state" data-gstate="' + i + '"></p></div>' +
-      (pz ? '<div class="gm__pz' + (g.day === '12-03' ? '' : ' gm__pz--q') + '">' + pz + '</div>' : '') + '<p class="day__prize' + (g.day === '12-03' ? '' : ' day__prize--q') + '">' + (g.day === '12-03' ? g.prize : '？？？') + '</p></div>' +
+      (pz ? '<div class="gm__pz">' + pz + '</div>' : '') + '<p class="day__prize"><span class="pr-real">' + g.prize + '</span><span class="pr-q">？？？</span></p></div>' +
       '<div class="gm__ring gm__ring--b"></div><div class="gm__base"><i class="gm__knob"></i></div></div>' +
       '<div class="gm__tgt"><p class="day__lbl day__lbl--tgt">対象商品</p>' +
       '<div class="tgp ' + size + '">' + pics + '</div></div></article>';
@@ -299,6 +299,13 @@
     var n = now();
     $$('[data-state]').forEach(function (el) { setState(el, termState(el.dataset.state, n)); });
     $$('[data-gstate]').forEach(function (el) { setState(el, gachaState(GACHA[+el.dataset.gstate], n)); });
+    // ガチャ: 前の回が終わるまでは中身を隠す(フレーム＋？)、終わった回はフレーム＋終了しました
+    $$('.gm[data-gi]').forEach(function (el) {
+      var i = +el.dataset.gi, g = GACHA[i], ended = n > g.end;
+      var secret = !ended && i > 0 && n <= GACHA[i - 1].end;
+      el.classList.toggle('gm--q', secret);
+      el.classList.toggle('gm--end', ended);
+    });
     var g = GACHA.find(function (x) { return n <= x.end; });
     var live = g && n >= g.start;
     // スーパーSALEのカウントダウン(開始前は開始まで、期間中は終了まで)

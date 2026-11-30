@@ -511,3 +511,11 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm--q .gm__mc::after{content:"";position:absolute;inset:0;z-index:3;background:url(images/gacha-smoke.webp?v=1) center/100% 100% no-repeat;pointer-events:none}
 .gm--q .gm__mc::before{content:"？";position:absolute;left:50%;top:44%;z-index:4;transform:translate(-50%,-50%);
   font-family:var(--sans);font-weight:700;font-size:30cqw;line-height:1;color:#fff;text-shadow:0 4px 12px #0000004d}
+/* ガチャ: 名前の出し分け、終了した回もフレーム＋「終了しました」 */
+.gm .pr-q{display:none}
+.gm--q .pr-real{display:none}.gm--q .pr-q{display:inline}
+.gm--end .gm__mc::after{content:"";position:absolute;inset:0;z-index:3;background:url(images/gacha-smoke.webp?v=1) center/100% 100% no-repeat;pointer-events:none}
+.gm--end .gm__mc::before{content:"終了しました";position:absolute;left:50%;top:44%;z-index:4;transform:translate(-50%,-50%);white-space:nowrap;
+  font-family:var(--sans);font-weight:700;font-size:10cqw;letter-spacing:.06em;line-height:1;color:#fff;text-shadow:0 3px 10px #0000004d}
+.gm--end .state{visibility:hidden}
+.gm__globe .day__prize .pr-q{font-size:1.3em;letter-spacing:.2em;color:#f6dfa6}
