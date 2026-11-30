@@ -414,3 +414,11 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__globe{top:22%;height:46%}.gm__pz{height:30cqw}
 /* 特別セットの対象商品: 帯なしで「対象商品：」を先頭に */
 #gift .gift__k{font-weight:700;color:var(--gold-l);margin-right:.2em}
+/* ガチャ内: 日付を大きく、商品を大きく、商品名は下寄せ */
+.gm__globe{top:17.5%;height:52%}
+.gm__globe .day__d{font-size:11.5cqw;line-height:1}
+.gm__pz{height:37cqw;margin-top:1.5cqw}
+.gm__globe .day__prize{margin-top:auto;padding-top:1cqw}
+.calsec__h button{letter-spacing:.06em}
+@media (max-width:600px){.calsec__h button{font-size:19px}}
+.gm__pz{height:34.5cqw;margin-top:1cqw}
