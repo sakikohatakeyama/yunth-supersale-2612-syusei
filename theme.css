@@ -500,3 +500,8 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
   font-family:var(--sans);font-weight:700;font-size:22cqw;line-height:1;color:#f6dfa6;
   text-shadow:0 0 12px #ffd77a99,0 3px 6px #0000008c}
 .gm__globe .day__prize--q{font-size:6.5cqw;letter-spacing:.2em;color:#f6dfa6}
+/* ガチャ開催日: 支給の球体画像を背景に */
+.gacha__dates--cap .gd{border:0;box-shadow:none;background:url(images/gacha-ball.webp?v=1) center/100% 100% no-repeat;filter:drop-shadow(0 8px 12px #5c000c66)}
+.gacha__dates--cap .gd::before,.gacha__dates--cap .gd::after{content:none}
+.gacha__dates--cap .gd i{color:#fff;text-shadow:0 1px 2px #b0103d80}
+.gacha__dates--cap .gd b,.gacha__dates--cap .gd small{color:var(--wine)}
