@@ -105,7 +105,7 @@
       '<svg class="gm__arc" viewBox="0 0 1000 1333" aria-hidden="true"><path id="gmArc' + i + '" d="M100,142 A680,680 0 0 1 900,142" fill="none"/><text><textPath href="#gmArc' + i + '" startOffset="50%" text-anchor="middle">当たるアイテム</textPath></text></svg>' +
       '<div class="gm__cap"></div><div class="gm__ring"></div>' +
       '<div class="gm__globe"><div class="day__top"><p class="day__d">' + g.m + '<small>(' + g.w + ')</small></p><p class="state" data-gstate="' + i + '"></p></div>' +
-      (pz ? '<div class="gm__pz">' + pz + '</div>' : '') + '<p class="day__prize">' + g.prize + '</p></div>' +
+      (pz ? '<div class="gm__pz' + (g.day === '12-03' ? '' : ' gm__pz--q') + '">' + pz + '</div>' : '') + '<p class="day__prize">' + g.prize + '</p></div>' +
       '<div class="gm__ring gm__ring--b"></div><div class="gm__base"><i class="gm__knob"></i></div></div>' +
       '<div class="gm__tgt"><p class="day__lbl day__lbl--tgt">対象商品</p>' +
       '<div class="tgp ' + size + '">' + pics + '</div></div></article>';

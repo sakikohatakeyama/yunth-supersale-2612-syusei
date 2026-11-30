@@ -491,3 +491,11 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
     radial-gradient(circle at 46% 40%,#ffffffc7 0,#ffe3eaa8 38%,#ff9fb68c 66%,#f0557c99 88%,#ffd3dec7 100%)}
 .gacha__dates--cap .gd::after{left:13%;top:7%;width:46%;height:22%;transform:rotate(-24deg);
   background:radial-gradient(closest-side,#ffffff 0,#fffffff0 45%,#ffffff00 100%);opacity:.95}
+/* 12/3以外の当たるアイテム: うっすらスモーク＋「？」 */
+.gm__pz--q{position:relative}
+.gm__pz--q .pz{filter:blur(1.5px) saturate(.6) brightness(.8) drop-shadow(0 3px 5px #0006);opacity:.75}
+.gm__pz--q::before{content:"";position:absolute;inset:-6% -4%;z-index:1;border-radius:50%;
+  background:radial-gradient(closest-side,#3a0610a6 0,#3a061080 60%,#3a061000 100%);backdrop-filter:blur(1px)}
+.gm__pz--q::after{content:"？";position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);
+  font-family:var(--sans);font-weight:700;font-size:22cqw;line-height:1;color:#f6dfa6;
+  text-shadow:0 0 12px #ffd77a99,0 3px 6px #0000008c}
