@@ -286,3 +286,14 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 @media (max-width:600px){.gacha__dates--cap{width:100%;gap:1.6%}.gacha__dates--cap .gd{width:24cqw;border-width:2px}.gacha__dates--cap .gd i{font-size:max(11px,4.1cqw)}.gacha__dates--cap .gd b{font-size:max(22px,9cqw)}}
 .gacha__dates--cap .gd::after{left:9%;top:16%;width:16%;height:12%}
 .gacha__dates--cap .gd::after{left:auto;right:7%;top:27%;width:11%;height:9%;transform:rotate(30deg)}
+/* ガチャ日カード: ガチャガチャ機のフォルム(ドーム＋台座＋つまみ) */
+.day{border-radius:50% 50% 20px 20px / 150px 150px 20px 20px;padding-bottom:64px;overflow:hidden;
+  background:radial-gradient(60% 34% at 30% 10%,#ffffff2e,#fff0 70%) padding-box,linear-gradient(var(--pn1),var(--pn1)) padding-box,var(--gold-line) border-box !important}
+.day__top{padding-top:34px}
+.day::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;border-top:3px solid #f3d592;
+  background:radial-gradient(circle at 50% 54%,#fff3d0 0 4px,#0000 5px),radial-gradient(circle at 50% 54%,#e6bd6c 0 17px,#a9152c 18px 20px,#0000 21px),linear-gradient(180deg,#e0283f,#9e0f24)}
+@media (max-width:600px){
+  .day{border-radius:50% 50% 16px 16px / 110px 110px 16px 16px;padding-bottom:52px}
+  .day__top{padding-top:26px}
+  .day::after{height:48px;background:radial-gradient(circle at 50% 54%,#fff3d0 0 3px,#0000 4px),radial-gradient(circle at 50% 54%,#e6bd6c 0 13px,#a9152c 14px 16px,#0000 17px),linear-gradient(180deg,#e0283f,#9e0f24)}
+}
