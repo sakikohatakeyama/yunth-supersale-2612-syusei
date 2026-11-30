@@ -301,3 +301,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .cm{font-size:.5em;margin:0 .04em 0 .02em;letter-spacing:0}
 .bonus--v2{border-top:0}.bonus--v2 .p10{padding-top:6px}
 .bonus--v2 .p10__lt{padding-bottom:0;line-height:1}
+.cm{font-size:.66em;margin:0 -.1em 0 -.03em}
