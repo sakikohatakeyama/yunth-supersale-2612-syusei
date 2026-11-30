@@ -220,3 +220,10 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .ticket .cp,.ticket .cp b,.ticket .cp i,.ticket p{color:var(--hot)}
 .ticket .btn,.ticket .btn--gold{background:var(--hot);color:#fff}
 .ticket .btn:hover{filter:brightness(1.08)}
+/* PDRN: さらに ポイント10倍 ＋ 特別セット */
+.bonus .p10__m{font-size:44px}
+.bonus .p10__m .pt{font-size:124px}
+.bonus .perk{position:relative;border-top:0;padding-top:4px}
+.bonus .perk::before{content:"＋";display:block;margin:0 auto 6px;font-weight:700;font-size:40px;line-height:1;color:var(--gold-l)}
+.bonus .perk__h{font-size:30px}
+@media (max-width:600px){.bonus .p10__m{font-size:34px}.bonus .p10__m .pt{font-size:96px}.bonus .perk::before{font-size:32px}.bonus .perk__h{font-size:25px}}
