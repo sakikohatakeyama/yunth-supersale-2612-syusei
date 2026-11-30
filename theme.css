@@ -475,3 +475,19 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .bonus--v2 .pt{margin-left:-.05em}
 .bonus--v2 .p10__lt>span{white-space:nowrap}
 .bonus--v2 .pt b{letter-spacing:-.03em}.bonus--v2 .pt i{margin-left:.04em}
+/* ガチャ開催日: 透明感のある、ちゅるんとした球体 */
+.gacha__dates--cap .gd{border:1.5px solid #ffffffcc;color:var(--wine);
+  background:
+    radial-gradient(70% 45% at 50% 108%,#ffffffa6,#fff0 70%),
+    radial-gradient(circle at 46% 38%,#fffafbf2 0,#ffe6ecee 38%,#ffb3c4d9 70%,#f26a8ccc 92%,#ffc5d3e6 100%);
+  box-shadow:0 10px 18px #5c000c59,0 0 0 3px #ffffff1f,inset 0 -10px 18px #e8406a59,inset 0 8px 14px #ffffff8c,inset 6px 0 12px #ffffff40}
+.gacha__dates--cap .gd::after{content:"";position:absolute;left:16%;top:8%;right:auto;width:42%;height:24%;border-radius:50%;transform:rotate(-20deg);
+  background:radial-gradient(closest-side,#fffffff2,#ffffff00);z-index:0}
+.gacha__dates--cap .gd::before{content:"";position:absolute;right:16%;bottom:12%;width:12%;height:8%;border-radius:50%;background:#ffffffb3;filter:blur(1px);z-index:0}
+.gacha__dates--cap .gd i,.gacha__dates--cap .gd b,.gacha__dates--cap .gd small{color:var(--wine)}
+.gacha__dates--cap .gd i{color:#b8143a}
+.gacha__dates--cap .gd{background:
+    radial-gradient(60% 40% at 50% 104%,#ffffff8c,#fff0 70%),
+    radial-gradient(circle at 46% 40%,#ffffffc7 0,#ffe3eaa8 38%,#ff9fb68c 66%,#f0557c99 88%,#ffd3dec7 100%)}
+.gacha__dates--cap .gd::after{left:13%;top:7%;width:46%;height:22%;transform:rotate(-24deg);
+  background:radial-gradient(closest-side,#ffffff 0,#fffffff0 45%,#ffffff00 100%);opacity:.95}

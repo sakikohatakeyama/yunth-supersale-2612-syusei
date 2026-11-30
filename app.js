@@ -223,7 +223,17 @@
   $('[data-cal-rows]').innerHTML = ROWS.filter(function (r) { return !(r.pre && isPdrnOver); }).map(function (r) {
     var bars = r.b.map(function (b) { return '<i style="--c:' + r.c + ';grid-column:' + (b[0] - 1) + '/' + b[1] + '"></i>'; }).join('');
     return '<a class="cal__row" href="#' + r.to + '"><p><span>' + r.t + '</span><small>' + r.s + '</small></p><div class="cal__track">' + bars + '</div></a>';
-  }).join('') + (isPdrnOver ? '' : '<p class="note" style="text-align:center;margin-top:12px">※サーモン抽出物：DNA-Na(整肌)</p>');
+  }).join('') + (isPdrnOver ? '' : '<p class="note" data-cal-pdrn style="text-align:center;margin-top:12px">※サーモン抽出物：DNA-Na(整肌)</p>');
+
+  // ページを開いたまま 12/2 23:59:59 を過ぎたら、その場で先行企画を消す
+  if (!isPdrnOver) {
+    setTimeout(function () {
+      isPdrnOver = true;
+      $('#pdrn').hidden = true;
+      $('#gift').classList.replace('sec--a', 'sec--b');
+      $$('[data-cal-rows] a[href="#pdrn"], [data-cal-pdrn]').forEach(function (el) { el.hidden = true; });
+    }, TERMS.pdrn[1] - now() + 1000);
+  }
 
   // スマホのカレンダー開閉(メニューから来たときは自動で開く)
   var calSec = $('#calendar'), calBtn = $('[data-cal-btn]');
