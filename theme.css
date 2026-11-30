@@ -422,3 +422,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .calsec__h button{letter-spacing:.06em}
 @media (max-width:600px){.calsec__h button{font-size:19px}}
 .gm__pz{height:34.5cqw;margin-top:1cqw}
+.gm__arc text{font-size:82px;letter-spacing:.1em}.gm__mc{margin-top:10%}
