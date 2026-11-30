@@ -426,3 +426,19 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__globe{top:21%;height:46%;justify-content:center}.gm__globe .day__prize{margin-top:1.5cqw;padding-top:0}
 .gm__globe{top:20%;height:48.5%}
 .gm__globe .day__d{font-size:10.5cqw}.gm__pz{height:32cqw}.gm__globe .state{font-size:3.2cqw;margin-top:.4cqw}
+/* ガチャ: 指定バランス(大きい日付・ドームに沿う大きいアーチ・画像・商品名を詰めて) */
+.gm__mc{margin-top:9%}
+.gm__arc text{font-size:100px;letter-spacing:.08em}
+.gm__globe{top:16.5%;height:56%;justify-content:flex-start}
+.gm__globe .day__d{font-size:15.5cqw;line-height:1;letter-spacing:-.01em}
+.gm__globe .day__d small{font-size:.4em}
+.gm__globe .state{font-size:3.2cqw;margin-top:.6cqw}
+.gm__pz{height:34cqw;margin-top:2.5cqw}
+.gm__globe .day__prize{margin-top:2cqw;font-size:5.6cqw;line-height:1.22}
+.gm__globe .day__prize:has(br){font-size:4.8cqw}
+.gm__globe>*{flex-shrink:0}
+.gm__globe .day__prize{font-size:5cqw;letter-spacing:0}.gm__globe .day__prize:has(br){font-size:4.8cqw}
+/* 開催中/終了の表示が出る日は画像を少し小さくして収める */
+.gm__globe:has(.state:not(:empty)) .gm__pz{height:31cqw}
+.gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:27.5cqw}
+.gm__globe{height:53.5%}

@@ -102,7 +102,7 @@
     var size = g.items.length === 1 ? 'tgp--1' : (serums.length === 4 && others.length === 1) ? 'tgp--grid' : '';
     var pz = (g.pz || []).map(function (k) { return '<img class="pz pz--' + k + '" src="images/pz-' + k + '.webp" alt="" loading="lazy">'; }).join('');
     return '<article class="day gm"><div class="gm__mc">' +
-      '<svg class="gm__arc" viewBox="0 0 1000 1333" aria-hidden="true"><path id="gmArc' + i + '" d="M210,68 A581,581 0 0 1 790,68" fill="none"/><text><textPath href="#gmArc' + i + '" startOffset="50%" text-anchor="middle">当たるアイテム</textPath></text></svg>' +
+      '<svg class="gm__arc" viewBox="0 0 1000 1333" aria-hidden="true"><path id="gmArc' + i + '" d="M100,142 A680,680 0 0 1 900,142" fill="none"/><text><textPath href="#gmArc' + i + '" startOffset="50%" text-anchor="middle">当たるアイテム</textPath></text></svg>' +
       '<div class="gm__cap"></div><div class="gm__ring"></div>' +
       '<div class="gm__globe"><div class="day__top"><p class="day__d">' + g.m + '<small>(' + g.w + ')</small></p><p class="state" data-gstate="' + i + '"></p></div>' +
       (pz ? '<div class="gm__pz">' + pz + '</div>' : '') + '<p class="day__prize">' + g.prize + '</p></div>' +
