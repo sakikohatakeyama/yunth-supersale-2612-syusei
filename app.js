@@ -161,7 +161,7 @@
 
   var price = function (a, b, from) {
     var t = from ? '〜' : '';
-    return '<p class="item__p"><span class="num">' + a + '</span>円' + t + '(税込)<br>クーポン利用で<strong><b>' + b + '</b><em>円' + t + '</em></strong></p>';
+    return '<p class="item__p"><span class="num">' + a + '</span>円' + t + '(税込)<br>クーポン利用で<strong><b>' + String(b).replace(/,/g, '<span class="cm">,</span>') + '</b><em>円' + t + '</em></strong></p>';
   };
   $('[data-serums]').innerHTML = SERUMS.map(function (s) {
     var it = G[s[0]];

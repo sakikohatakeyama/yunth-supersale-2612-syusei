@@ -297,3 +297,6 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
   .day__top{padding-top:26px}
   .day::after{height:48px;background:radial-gradient(circle at 50% 54%,#fff3d0 0 3px,#0000 4px),radial-gradient(circle at 50% 54%,#e6bd6c 0 13px,#a9152c 14px 16px,#0000 17px),linear-gradient(180deg,#e0283f,#9e0f24)}
 }
+/* 大きい金額のカンマを小さく */
+.cm{font-size:.5em;margin:0 .04em 0 .02em;letter-spacing:0}
+.bonus--v2{border-top:0}.bonus--v2 .p10{padding-top:6px}
