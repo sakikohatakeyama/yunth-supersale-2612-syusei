@@ -423,3 +423,6 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 @media (max-width:600px){.calsec__h button{font-size:19px}}
 .gm__pz{height:34.5cqw;margin-top:1cqw}
 .gm__arc text{font-size:82px;letter-spacing:.1em}.gm__mc{margin-top:10%}
+.gm__globe{top:21%;height:46%;justify-content:center}.gm__globe .day__prize{margin-top:1.5cqw;padding-top:0}
+.gm__globe{top:20%;height:48.5%}
+.gm__globe .day__d{font-size:10.5cqw}.gm__pz{height:32cqw}.gm__globe .state{font-size:3.2cqw;margin-top:.4cqw}
