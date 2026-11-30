@@ -449,3 +449,9 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:25.5cqw}
 .gm__arc text{font-size:86px}
 .gm__arc text{letter-spacing:.04em}
+/* スマホ: ヘッダー(ロゴ)を上に固定 */
+@media (max-width:600px){
+  .site{position:sticky;top:0;z-index:60;box-shadow:0 2px 8px #0000004d}
+  html{scroll-padding-top:64px}
+}
+.main{overflow:clip}
