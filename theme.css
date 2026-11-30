@@ -378,3 +378,13 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__tgt .day__lbl--tgt{font-size:16px}
 .gm__tgt .tgp{width:74%;margin-left:auto;margin-right:auto}
 @media (max-width:600px){.gm__pz{height:74px}.gm__globe .day__d{font-size:26px}.gm__tgt .day__lbl--tgt{font-size:14px}.gm__tgt .tgp{width:72%}}
+/* カレンダー: PCもスマホと同じく、ボタンを押すと開く */
+.calsec{padding:0}
+.calsec__h button{padding:20px 18px;font-size:26px;cursor:pointer;pointer-events:auto}
+.calsec__h i{display:block;position:relative;width:30px;height:30px;border-radius:50%;background:var(--gold-grad)}
+.calsec__h i::before,.calsec__h i::after{content:"";position:absolute;left:8px;top:14px;width:14px;height:2px;background:var(--wine);transition:transform .25s}
+.calsec__h i::after{transform:rotate(90deg)}
+.calsec.is-open .calsec__h i::after{transform:none}
+.cal{display:none;margin:0 24px 26px}
+.calsec.is-open .cal{display:block}
+@media (max-width:600px){.calsec__h button{padding:17px 18px;font-size:22px}.calsec__h i{width:26px;height:26px}.calsec__h i::before,.calsec__h i::after{left:7px;top:12px;width:12px}.cal{margin:0 12px 20px}}
