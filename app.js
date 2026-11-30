@@ -9,6 +9,8 @@
   var SHOW_PRIZE = true;
 
   var T = function (s) { return new Date('2026-' + s + '+09:00').getTime(); };
+  // スーパーSALEの期間(ページの期間: 先行企画〜DEAL終了)
+  var SALE = [T('12-02T10:00:00'), T('12-11T09:59:59')];
   var TERMS = {
     pdrn: [T('12-02T10:00:00'), T('12-02T23:59:59'), '12/2(水) 10:00', '23:59'],
     serum: [T('12-03T10:00:00'), T('12-11T01:59:59'), '12/3(木) 10:00', '12/11(金) 1:59'],
@@ -96,14 +98,11 @@
     var serums = g.items.filter(isSerum), others = g.items.filter(function (k) { return !isSerum(k); });
     var pics = (serums.length ? '<div class="tgp__s">' + serums.map(pic).join('') + '</div>' : '') +
       (others.length ? '<div class="tgp__o">' + others.map(pic).join('') + '</div>' : '');
-    var names = g.items.map(function (k) {
-      return '<a class="tgt__btn" href="' + url(G[k][0]) + '" target="_blank" rel="noopener">' + G[k][2].replace(/<br>|<wbr>/g, '') + '</a>';
-    }).join('');
     // 美容液4つ＋その他1つの日は、美容液を2×2、右にその他
     var size = g.items.length === 1 ? 'tgp--1' : (serums.length === 4 && others.length === 1) ? 'tgp--grid' : '';
     return '<article class="day"><div class="day__top"><p class="day__d">' + g.m + '<small>(' + g.w + ')</small></p><p class="state" data-gstate="' + i + '"></p></div>' +
       '<div class="day__body">' + prize + '<p class="day__lbl day__lbl--tgt">対象商品</p>' + (g.img ? '<img class="slot__img" src="' + src(g.img) + '" alt="対象商品" loading="lazy">' : '') +
-      '<div class="tgp ' + size + '">' + pics + '</div><div class="tgt tgt--btns">' + names + '</div></div></article>';
+      '<div class="tgp ' + size + '">' + pics + '</div></div></article>';
   }).join('');
 
   // 日別カードのスライド(左右に必ず隣のカードが見えるよう、前後に複製を置いてループさせる)
@@ -286,15 +285,17 @@
     $$('[data-gstate]').forEach(function (el) { setState(el, gachaState(GACHA[+el.dataset.gstate], n)); });
     var g = GACHA.find(function (x) { return n <= x.end; });
     var live = g && n >= g.start;
+    // スーパーSALEのカウントダウン(開始前は開始まで、期間中は終了まで)
+    var saleLive = n >= SALE[0], saleTo = saleLive ? SALE[1] : SALE[0];
     var html = '';
-    if (g) {
-      var d = (live ? g.end : g.start) - n, D = Math.floor(d / 864e5);
+    if (n <= SALE[1]) {
+      var d = saleTo - n, D = Math.floor(d / 864e5);
       html = (D ? D + '<i>日</i>' : '') + pad(Math.floor(d / 36e5) % 24) + '<i>時間</i>' + pad(Math.floor(d / 6e4) % 60) + '<i>分</i>' + pad(Math.floor(d / 1e3) % 60) + '<i>秒</i>';
     }
     $$('[data-gcd]').forEach(function (c) {
-      c.hidden = !g;
-      if (!g) return;
-      c.querySelector('.gcd__l').textContent = live ? 'ガチャ 22:00まで あと' : 'ガチャ ' + g.m + '(' + g.w + ') 20:00まで';
+      c.hidden = n > SALE[1];
+      if (c.hidden) return;
+      c.querySelector('.gcd__l').textContent = saleLive ? 'スーパーSALE 終了まで あと' : 'スーパーSALE 開始まで あと';
       c.querySelector('.gcd__n').innerHTML = html;
     });
     $$('[data-offer]').forEach(function (a) {
