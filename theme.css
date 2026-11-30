@@ -442,3 +442,8 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__globe:has(.state:not(:empty)) .gm__pz{height:31cqw}
 .gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:27.5cqw}
 .gm__globe{height:53.5%}
+/* 日付をもう少し下に */
+.gm__globe{top:18.5%;height:51.5%}
+.gm__pz{margin-top:1.4cqw}
+.gm__globe:has(.state:not(:empty)) .gm__pz{height:30cqw}
+.gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:25.5cqw}
