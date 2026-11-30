@@ -227,3 +227,47 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .bonus .perk::before{content:"＋";display:block;margin:0 auto 6px;font-weight:700;font-size:40px;line-height:1;color:var(--gold-l)}
 .bonus .perk__h{font-size:30px}
 @media (max-width:600px){.bonus .p10__m{font-size:34px}.bonus .p10__m .pt{font-size:96px}.bonus .perk::before{font-size:32px}.bonus .perk__h{font-size:25px}}
+
+/* PDRN v2: さらに！ポイント10倍 ＋ 特別セット(画像) */
+.bonus--v2 .p10{padding:18px 6px 6px}
+.bonus--v2 .p10__row{display:flex;justify-content:center;align-items:flex-end;gap:10px;font-weight:700;line-height:1;color:var(--cream)}
+.bonus--v2 .p10__lt{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-bottom:.32em;font-size:52px;letter-spacing:.04em;color:#fff}
+.bonus--v2 .p10__lt span:last-child{color:var(--cream)}
+.bonus--v2 .pt{font-family:var(--num);font-weight:600;font-size:150px;line-height:.8;letter-spacing:-.03em}
+.bonus--v2 .pt i{font-family:var(--sans);font-style:normal;font-weight:700;font-size:.5em;margin-left:.02em}
+.bonus--v2 .p10 .note{margin-top:10px}
+.bonus--v2 .perk--img{position:relative;margin:30px 14px 0;padding:20px 12px 22px;border:2px dotted #f6dfa6;border-radius:18px}
+.bonus--v2 .perk__plus{position:absolute;left:50%;top:0;transform:translate(-50%,-55%);padding:0 14px;background:var(--pn2);font-weight:700;font-size:44px;line-height:1;color:var(--cream)}
+.bonus--v2 .perk__h{font-size:40px;letter-spacing:.06em;color:var(--cream)}
+.bonus--v2 .perk__sets{display:flex;justify-content:center;align-items:flex-end;gap:5%;margin-top:14px}
+.bonus--v2 .perk__set{display:flex;flex-direction:column;align-items:center}
+.bonus--v2 .perk__q{font-weight:700;font-size:20px;line-height:1.2;color:#fff;padding:3px 16px;border-radius:999px;background:#ffffff26}
+.bonus--v2 .perk__q b{font-family:var(--num);font-weight:600;font-size:1.3em;margin-right:1px}
+.bonus--v2 .perk__pics{display:flex;align-items:flex-end;gap:4px;height:110px;margin-top:12px}
+.bonus--v2 .perk__pics img{height:76%;width:auto}
+.bonus--v2 .perk__pics img.mk{height:100%;margin-left:4px}
+.bonus--v2 .perk__n{margin-top:10px;font-weight:700;font-size:15px;line-height:1.45;color:#fff}
+.bonus--v2>.note{margin:12px 0 16px}
+.calc--row{display:flex;justify-content:center;align-items:center;gap:14px}
+.calc--row .calc__l{display:flex;flex-direction:column;align-items:flex-start;font-weight:700;font-size:20px;line-height:1.5}
+.calc--row strong{display:inline;white-space:nowrap}
+.calc--row strong b{font-size:92px;line-height:1}
+.calc--row strong em{font-size:40px}
+@media (max-width:600px){
+  .bonus--v2 .p10__lt{font-size:30px;gap:5px}
+  .bonus--v2 .pt{font-size:96px}
+  .bonus--v2 .perk--img{margin:26px 0 0;padding:18px 6px 18px}
+  .bonus--v2 .perk__plus{font-size:34px;padding:0 10px}
+  .bonus--v2 .perk__h{font-size:28px}
+  .bonus--v2 .perk__sets{gap:4%}
+  .bonus--v2 .perk__q{font-size:15px;padding:2px 11px}
+  .bonus--v2 .perk__pics{height:80px;gap:2px}
+  .bonus--v2 .perk__n{font-size:12px}
+  .calc--row{gap:8px}
+  .calc--row .calc__l{font-size:14px}
+  .calc--row .num{font-size:19px}
+  .calc--row strong b{font-size:56px}
+  .calc--row strong em{font-size:26px}
+}
+.bonus--v2 .perk::before{content:none}
+.bonus--v2 .perk__sets{align-items:flex-start}
