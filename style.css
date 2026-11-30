@@ -635,3 +635,7 @@ sup{font-size:max(10px,.42em);font-weight:500;vertical-align:super;line-height:0
 .newbox__note{margin-top:10px;font-size:12px;line-height:1.6;color:var(--soft)}
 @media (min-width:1220px) and (max-height:859px){.newbox__m b{font-size:70px}.newbox__body{padding:12px 12px 14px}}
 .rail--l{text-align:center}
+/* 左: タイマーの上にロゴ */
+.rail__brand{padding:16px 12px 6px}
+.rail__brand .rail__logo{width:104px}
+.rail__brand+.rcd.rbox__head{padding-top:6px}
