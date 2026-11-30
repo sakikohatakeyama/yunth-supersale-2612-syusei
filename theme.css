@@ -465,3 +465,12 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .h2 sup{margin-left:-.05em;letter-spacing:0;font-size:.4em}
 @media (max-width:600px){.h2{font-size:34px}.h2 small{font-size:20px}#new .h2{font-size:30px}}
 .h2 sup{margin-left:-.25em}
+/* さらに！ポイント10倍: 詰める(見本どおり) */
+.bonus--v2 .p10__row{gap:2px}
+.bonus--v2 .p10__lt{letter-spacing:0;gap:4px}
+.bonus--v2 .p10__lt span:first-child{letter-spacing:-.02em}
+.bonus--v2 .pt b{letter-spacing:-.05em}
+.bonus--v2 .pt i{margin-left:-.02em}
+.bonus--v2 .p10__lt .ex{font-style:normal;margin-left:-.28em;margin-right:-.3em}
+.bonus--v2 .pt{margin-left:-.05em}
+.bonus--v2 .p10__lt>span{white-space:nowrap}
