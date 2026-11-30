@@ -649,5 +649,7 @@ sup{font-size:max(10px,.42em);font-weight:500;vertical-align:super;line-height:0
 .gift__names{text-wrap:pretty}
 .gift__names2{margin-top:6px;font-size:12.5px;line-height:1.6;color:var(--cream)}
 /* 左: ロゴは枠の外(上) */
-.rail__toplogo{display:block;width:120px;height:auto;margin:0 auto 12px;flex:none}
-@media (min-width:1220px) and (max-height:859px){.rail__toplogo{width:100px;margin-bottom:8px}}
+.rail__toplink{display:block;flex:none;width:fit-content;margin:0 auto 12px;transition:opacity .2s}
+.rail__toplink:hover{opacity:.8}
+.rail__toplogo{display:block;width:142px;height:auto}
+@media (min-width:1220px) and (max-height:859px){.rail__toplogo{width:118px}.rail__toplink{margin-bottom:8px}}
