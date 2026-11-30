@@ -20,11 +20,24 @@ iframe{display:block;width:390px;height:860px;border:0;border-radius:12px;backgr
 <h1>Yunthガチャ 日付ごとの表示（確認用）</h1>
 <p class="lead">各枠はその日時に時計を合わせたスマホ表示です。枠の中でスクロール・左右の矢印で他の回も見られます。</p>
 <div class="grid">
-<figure><figcaption>12/2（水）〜 12/3 21:59<small>3日：表示中／4・5・10日：フレーム＋？</small></figcaption><iframe src="red.html?now=2026-12-03T21:00#gacha" loading="lazy"></iframe></figure>
-<figure><figcaption>12/3 22:00 〜 12/4 21:59<small>3日：終了しました／4日：表示中／5・10日：？</small></figcaption><iframe src="red.html?now=2026-12-04T21:00#gacha" loading="lazy"></iframe></figure>
-<figure><figcaption>12/4 22:00 〜 12/5 21:59<small>3・4日：終了しました／5日：表示中／10日：？</small></figcaption><iframe src="red.html?now=2026-12-05T21:00#gacha" loading="lazy"></iframe></figure>
-<figure><figcaption>12/5 22:00 〜 12/10 21:59<small>3・4・5日：終了しました／10日：表示中</small></figcaption><iframe src="red.html?now=2026-12-10T21:00#gacha" loading="lazy"></iframe></figure>
-<figure><figcaption>12/10 22:00 以降<small>全回：終了しました</small></figcaption><iframe src="red.html?now=2026-12-10T22:30#gacha" loading="lazy"></iframe></figure>
+<figure><figcaption>12/2（水）〜 12/3 21:59<small>3日：表示中／4・5・10日：フレーム＋？</small></figcaption><iframe src="red.html?now=2026-12-03T21:00" ></iframe></figure>
+<figure><figcaption>12/3 22:00 〜 12/4 21:59<small>3日：終了しました／4日：表示中／5・10日：？</small></figcaption><iframe src="red.html?now=2026-12-04T21:00" ></iframe></figure>
+<figure><figcaption>12/4 22:00 〜 12/5 21:59<small>3・4日：終了しました／5日：表示中／10日：？</small></figcaption><iframe src="red.html?now=2026-12-05T21:00" ></iframe></figure>
+<figure><figcaption>12/5 22:00 〜 12/10 21:59<small>3・4・5日：終了しました／10日：表示中</small></figcaption><iframe src="red.html?now=2026-12-10T21:00" ></iframe></figure>
+<figure><figcaption>12/10 22:00 以降<small>全回：終了しました</small></figcaption><iframe src="red.html?now=2026-12-10T22:30" ></iframe></figure>
 </div>
+<script>
+document.querySelectorAll('iframe').forEach(function (f) {
+  f.addEventListener('load', function () {
+    var go = function () {
+      var w = f.contentWindow, d = f.contentDocument, el = d && d.getElementById('gacha');
+      if (!el) return;
+      d.documentElement.style.scrollBehavior = 'auto';
+      w.scrollTo(0, el.getBoundingClientRect().top + w.scrollY - 60);
+    };
+    go(); setTimeout(go, 800); setTimeout(go, 2000);
+  });
+});
+</script>
 </body>
 </html>
