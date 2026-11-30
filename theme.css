@@ -448,3 +448,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .gm__globe:has(.state:not(:empty)) .gm__pz{height:30cqw}
 .gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:25.5cqw}
 .gm__arc text{font-size:86px}
+.gm__arc text{letter-spacing:.04em}
