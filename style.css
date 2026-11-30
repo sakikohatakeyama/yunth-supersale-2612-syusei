@@ -653,3 +653,10 @@ sup{font-size:max(10px,.42em);font-weight:500;vertical-align:super;line-height:0
 .rail__toplink:hover{opacity:.8}
 .rail__toplogo{display:block;width:142px;height:auto}
 @media (min-width:1220px) and (max-height:859px){.rail__toplogo{width:118px}.rail__toplink{margin-bottom:8px}}
+/* 特別セットの対象商品・注記: 左詰め、行間を詰め、改行は自然に */
+#gift .gift__names,#gift .gift__names2,#gift .note{text-align:left;line-height:1.45}
+#gift .gift__names{text-wrap:wrap}
+#gift .gift__names>span{white-space:normal}
+#gift .gift__names2{margin-top:4px}
+#gift .gift__tgt .note,#gift>.panel>.note{margin-top:10px}
+@media (max-width:600px){#gift .gift__names,#gift .gift__names2,#gift .note{line-height:1.45}}
