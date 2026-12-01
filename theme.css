@@ -522,3 +522,5 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 /* ガチャ内の「開催中/本日開催」は出さない(商品名の位置がずれないように) */
 .gm__globe .state{display:none !important}
 .gm__globe:has(.state:not(:empty)) .gm__pz,.gm__globe:has(.state:not(:empty)):has(.day__prize br) .gm__pz{height:34cqw}
+
+.tier__g sup,.perk__n sup{font-size:.55em;margin-left:.02em}
