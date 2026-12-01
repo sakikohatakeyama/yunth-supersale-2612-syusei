@@ -3,7 +3,14 @@
 
   /* ===== 差し替えはここだけ ===== */
   // URLが決まったら入れる(空のあいだはボタンを押しても移動しない)
-  var LINKS = { pdrnCoupon: '', serumCoupon: '', skinCoupon: '', moreCoupon: '', boostCoupon: '', entry: '' };
+  var LINKS = {
+    pdrnCoupon: '',
+    serumCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=WUZIVS1JUFdNLU01V1MtQllWQg--&rt=',
+    skinCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=UlFWUC1TM0RILVFCNFQtVjc2Tw--&rt=',
+    moreCoupon: '',
+    boostCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=TVQ3Si0zS0NWLURTREQtV0ZFNg--&rt=',
+    entry: ''
+  };
   var ITEM_URL = 'https://item.rakuten.co.jp/yunth/';
   // ガチャで当たるアイテムをページに出さない場合は false
   var SHOW_PRIZE = true;
