@@ -9,7 +9,7 @@
     skinCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=UlFWUC1TM0RILVFCNFQtVjc2Tw--&rt=',
     moreCoupon: '',
     boostCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=TVQ3Si0zS0NWLURTREQtV0ZFNg--&rt=',
-    entry: ''
+    entry: 'https://event.rakuten.co.jp/incentive/ichiba/henbai/other/2026120410xbf/'
   };
   var ITEM_URL = 'https://item.rakuten.co.jp/yunth/';
   // ガチャで当たるアイテムをページに出さない場合は false
