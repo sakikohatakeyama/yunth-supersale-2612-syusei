@@ -199,7 +199,19 @@
   $$('[data-item]').forEach(function (a) { a.href = url(a.dataset.item); a.target = '_blank'; a.rel = 'noopener'; });
   $$('[data-link]').forEach(function (a) {
     var u = LINKS[a.dataset.link];
-    if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; return; }
+    if (u) {
+      a.href = u; a.target = '_blank'; a.rel = 'noopener';
+      // クーポン券のどこを押してもクーポンページへ
+      var tk = a.closest('.ticket');
+      if (tk) {
+        tk.classList.add('is-link');
+        tk.addEventListener('click', function (e) {
+          if (e.target.closest('a')) return;
+          window.open(u, '_blank', 'noopener');
+        });
+      }
+      return;
+    }
     a.addEventListener('click', function (e) { e.preventDefault(); });
   });
 

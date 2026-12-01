@@ -538,3 +538,4 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
   .notes{font-size:13px;line-height:1.65}
   .notes li{padding:7px 0 7px 1.1em}
 }
+.ticket.is-link{cursor:pointer}
