@@ -4,10 +4,10 @@
   /* ===== 差し替えはここだけ ===== */
   // URLが決まったら入れる(空のあいだはボタンを押しても移動しない)
   var LINKS = {
-    pdrnCoupon: '',
+    pdrnCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=RFIyQi1ZT1BRLVpDU0stRUlLQw--&rt=',
     serumCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=WUZIVS1JUFdNLU01V1MtQllWQg--&rt=',
     skinCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=UlFWUC1TM0RILVFCNFQtVjc2Tw--&rt=',
-    moreCoupon: '',
+    moreCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=S1RXQi1ZTlVELVVJVkEtNEFZWQ--&rt=',
     boostCoupon: 'https://coupon.rakuten.co.jp/getCoupon?getkey=TVQ3Si0zS0NWLURTREQtV0ZFNg--&rt=',
     entry: 'https://event.rakuten.co.jp/incentive/ichiba/henbai/other/2026120410xbf/'
   };
