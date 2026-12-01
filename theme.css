@@ -526,3 +526,15 @@ body::before{background:linear-gradient(180deg,var(--out),var(--bg2) 55%,var(--o
 .tier__g sup,.perk__n sup{font-size:.55em;margin-left:.02em}
 /* クーポン券: 点線なし・角丸を少し大きく */
 .ticket{outline:0;border-radius:14px}
+
+/* 12/1 修正 */
+.gacha__ttl--img{line-height:0}
+.gacha__ttl--img img{display:block;width:min(78%,440px);height:auto;margin:0 auto;filter:drop-shadow(0 3px 6px #5c000c66)}
+.h2__num{font-family:var(--num);font-weight:600;letter-spacing:0;margin-right:.08em}
+.sp-br{display:none}
+@media (max-width:600px){
+  .sp-br{display:inline}
+  .note{font-size:12px;line-height:1.6}
+  .notes{font-size:13px;line-height:1.65}
+  .notes li{padding:7px 0 7px 1.1em}
+}
